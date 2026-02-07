@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-blueberrycountfronte-dev-1a16c-authRole",
+      "UnauthRoleArn": "arn:aws:iam::637423241817:role/amplify-blueberrycountfronte-dev-1a16c-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::637423241817:role/amplify-blueberrycountfronte-dev-1a16c-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-blueberrycountfronte-dev-1a16c-deployment",
+      "UnauthRoleName": "amplify-blueberrycountfronte-dev-1a16c-unauthRole",
+      "StackName": "amplify-blueberrycountfronte-dev-1a16c",
+      "StackId": "arn:aws:cloudformation:us-east-1:637423241817:stack/amplify-blueberrycountfronte-dev-1a16c/7fadc570-0167-11f1-8ce7-0affcc2e178d",
+      "AmplifyAppId": "d2xutheebj793v"
+    },
+    "categories": {
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d2xutheebj793v",
+          "type": "manual"
+        }
+      }
+    }
+  }
+}
